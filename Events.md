@@ -14,7 +14,7 @@ map.on("bfl:layerloaded", ({fileName}) => {
 
 ### All available events
 
-| Event Name                   | Returns                       | Description                                                                                                          |
+| Event Name                   | Event type                    | Description                                                                                                          |
 |------------------------------|-------------------------------|----------------------------------------------------------------------------------------------------------------------|
 | `bfl:layerloaded`            | LayerLoadedEventHandler       | Event fired when the data is successfully loaded on map.                                                             |
 | `bfl:layerloaderror`         | LayerLoadErrorEventHandler    | Event fired when the loader fails to load your file.                                                                 |
@@ -47,6 +47,8 @@ Object structure:
 - message: string;
 
 #### FileNotSupportedEventHandler
+
+Object structure:
 
 - fileName: string;
 - fileExtension: string;

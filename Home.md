@@ -53,7 +53,7 @@ However, **web browsers do not have access to the user’s file system directory
 the browser only provides access to the files explicitly selected by the user.
 
 So, When uploading a Shapefile in the browser, you must select **all required components at the same time** (.shp, .shx, .dbf, etc.). If only the `.shp`
-file is selected, the plugin cannot access the associated files and the import will fail or result in incomplete data.
+file is selected, the plugin cannot access the associated files and the import will result in incomplete data.
 
 ## Design Philosophy
 

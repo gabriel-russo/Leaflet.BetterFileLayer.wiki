@@ -18,7 +18,7 @@ import { BetterFileLayer } from "leaflet-better-filelayer";
 Or via CDN, importing using HTML tags:
 
 ```html
-<!-- Leaflet BetterFileLayer version 0.1.1 -->
+<!-- Leaflet BetterFileLayer version 2.0.0 -->
     <head>
         <link rel="stylesheet" href="https://unpkg.com/leaflet-better-filelayer@2.0.0/dist/leaflet.betterfilelayer.css" crossorigin="anonymous" referrerpolicy="no-referrer">
     </head>
@@ -42,7 +42,7 @@ const bfl = new BetterFileLayer()
 map.addControl(bfl);
 ```
 
-If you want to customize, you can use the options:
+If you want to customize, you can use these options:
 
 ```javascript
 // BetterFileLayerControlOptions type:
@@ -71,8 +71,8 @@ onEachFeature: (feature: Feature, layer: Layer) => void;
 * Layer used to Load the data. Custom Layers must be Type of GeoJSON.
 */
 layer: GeoJSON;
-/**
 
+/**
 * Supported extensions by HTML File Input.
 */
 extensions: SupportedExtensions[];
@@ -100,9 +100,10 @@ text: {
     title: string;
 };
 /**
-* Custom External button. Must be input element of type file.
+* (Optional) Custom External button. Must be input element of type file.
 */
-button?: HTMLElement | HTMLInputElement;
+button?: HTMLInputElement;
+
 /**
 * Enable or disable layer autoload. If true the plugin will
 * create the layer, add into map and send it via bfl:layerloaded event.
@@ -114,7 +115,7 @@ addOnMap: boolean;
 After adding all the options you want to customize, instantiate with your options:
 
 ```javascript
-const options = { position: 'topright', fileSizeLimit: 1024 * 20, text: { title: "Upload Layers" } }
+const options = { position: 'topright', fileSizeLimit: 1024 * 20, text: { title: "Upload Layers" } };
 
 const bfl = new BetterFileLayer(options);
 
@@ -129,7 +130,11 @@ After you instantiate the leaflet Map, you will hold the "map" object.
 const map = L.map('map')
 ```
 
-After that you need to import the Better File Layer (BFL) plugin via CDN or NPM, like this:
+After that you need to import the Better File Layer (BFL) plugin via CDN or NPM:
+
+```commandline
+npm install leaflet-better-filelayer@1.0.1
+```
 
 `import` if you already downloaded via NPM:
 ```javascript
